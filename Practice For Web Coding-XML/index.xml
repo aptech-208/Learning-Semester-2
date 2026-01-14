@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<index>
+    <entry>
+        <title>Home</title>
+        <url>/home</url>
+    </entry>
+    <entry>
+        <title>About Us</title>
+        <url>/about</url>
+    </entry>
+    <entry>
+        <title>Contact</title>
+        <url>/contact</url>
+    </entry>
+    <entry>
+        <title>Services</title>
+        <url>/services</url>
+    </entry>
+</index>
